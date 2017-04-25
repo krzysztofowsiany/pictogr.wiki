@@ -1,1 +1,2 @@
-Welcome to the pictogr wiki!
+git submodule init
+git submodule update --remote
